@@ -1,3 +1,13 @@
+## 安装依赖
+> zabbix
+> 
+> grafana + zabbix插件
+
+* 我的zabbix安装在/opt/zabbix/，监控脚本部分文件路径需要根据你的安装目录有所调整
+* 导入zabbix的template
+* scripts放到你的zabbix脚本目录。zabbix_agentd.conf.d/monitor-es.conf放到你的zabbix配置目录
+* 导入grafana dashboard模版
+
 ## 模块分类
 ![](https://github.com/sapling/es/raw/master/zabbix/grafana/%E5%88%86%E7%B1%BB%E6%88%AA%E5%9B%BE.png)
 ## 截图
